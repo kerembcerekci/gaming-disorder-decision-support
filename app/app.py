@@ -22,7 +22,7 @@ COUNTRY_FILE = ROOT / "data" / "processed" / "rq2_country_estimates.csv"
 SLOPES_FILE = ROOT / "reports" / "tables" / "rq1_simple_slopes.csv"
 COLORS = {"x1": "#adb5bd", "x2": "#89c2d9", "x3": "#90be6d", "x4": "#2a6f97", "x5": "#e76f51"}
 
-st.set_page_config(page_title="Gaming Disorder Prevention Planner", page_icon="🎮", layout="wide")
+st.set_page_config(page_title="Gaming Disorder Prevention Planner", layout="wide")
 
 
 @st.cache_data
@@ -90,7 +90,7 @@ params = replace(
 result = solve(params)
 
 # ------------------------------------------------------------------ header
-st.title("🎮 Gaming Disorder Prevention Planner")
+st.title("Gaming Disorder Prevention Planner")
 st.markdown(
     "Decision support for allocating a **prevention budget for problematic gaming among young working adults "
     "(18–34)**. The tool combines survey data, global labour statistics and a linear programming model."
