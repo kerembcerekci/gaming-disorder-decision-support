@@ -1,0 +1,9 @@
+Outcome,Motivation,Slope per 10 h,CI low,CI high,p,n
+Anxiety (GAD-7),Fun,0.179,-0.11,0.468,0.226,1070
+Anxiety (GAD-7),Improving,0.069,-0.211,0.349,0.628,864
+Anxiety (GAD-7),Winning,0.689,0.283,1.095,0.001,418
+Anxiety (GAD-7),Relaxing,0.116,-0.736,0.967,0.79,134
+Life satisfaction (SWLS),Fun,-0.546,-0.934,-0.159,0.006,1070
+Life satisfaction (SWLS),Improving,-0.473,-0.937,-0.009,0.046,864
+Life satisfaction (SWLS),Winning,-0.915,-1.356,-0.473,0.0,418
+Life satisfaction (SWLS),Relaxing,-0.934,-1.951,0.084,0.072,134

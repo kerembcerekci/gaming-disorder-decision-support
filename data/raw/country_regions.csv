@@ -1,0 +1,186 @@
+country,iso3,continent
+Afghanistan,AFG,Asia
+Albania,ALB,Europe
+Algeria,DZA,Africa
+Angola,AGO,Africa
+Antigua and Barbuda,ATG,America
+Argentina,ARG,America
+Armenia,ARM,Asia
+Australia,AUS,Oceania
+Austria,AUT,Europe
+Azerbaijan,AZE,Asia
+Bahamas,BHS,America
+Bangladesh,BGD,Asia
+Barbados,BRB,America
+Belarus,BLR,Europe
+Belgium,BEL,Europe
+Belize,BLZ,America
+Benin,BEN,Africa
+Bhutan,BTN,Asia
+"Bolivia, Plurinational State of",BOL,America
+Bosnia and Herzegovina,BIH,Europe
+Botswana,BWA,Africa
+Brazil,BRA,America
+Brunei Darussalam,BRN,Asia
+Bulgaria,BGR,Europe
+Burkina Faso,BFA,Africa
+Burundi,BDI,Africa
+Cambodia,KHM,Asia
+Cameroon,CMR,Africa
+Canada,CAN,America
+Cape Verde,CPV,Africa
+Cayman Islands,CYM,America
+Chad,TCD,Africa
+Chile,CHL,America
+Colombia,COL,America
+Comoros,COM,Africa
+"Congo, Democratic Republic of the",COD,Africa
+Cook Islands,COK,Oceania
+Costa Rica,CRI,America
+Croatia,HRV,Europe
+Curaçao,CUW,America
+Cyprus,CYP,Asia
+Czechia,CZE,Europe
+Côte d'Ivoire,CIV,Africa
+Denmark,DNK,Europe
+Djibouti,DJI,Africa
+Dominican Republic,DOM,America
+Ecuador,ECU,America
+Egypt,EGY,Africa
+El Salvador,SLV,America
+Equatorial Guinea,GNQ,Africa
+Estonia,EST,Europe
+Eswatini,SWZ,Africa
+Ethiopia,ETH,Africa
+"Falkland Islands, Malvinas",FLK,America
+Fiji,FJI,Oceania
+Finland,FIN,Europe
+France,FRA,Europe
+Gabon,GAB,Africa
+Gambia,GMB,Africa
+Georgia,GEO,Asia
+Germany,DEU,Europe
+Ghana,GHA,Africa
+Greece,GRC,Europe
+Grenada,GRD,America
+Guatemala,GTM,America
+Guinea,GIN,Africa
+Guinea-Bissau,GNB,Africa
+Guyana,GUY,America
+Honduras,HND,America
+"Hong Kong, China",HKG,Asia
+Hungary,HUN,Europe
+Iceland,ISL,Europe
+India,IND,Asia
+Indonesia,IDN,Asia
+"Iran, Islamic Republic of",IRN,Asia
+Iraq,IRQ,Asia
+Ireland,IRL,Europe
+Isle of Man,IMN,Europe
+Israel,ISR,Asia
+Italy,ITA,Europe
+Jamaica,JAM,America
+Japan,JPN,Asia
+Jordan,JOR,Asia
+Kazakhstan,KAZ,Asia
+Kenya,KEN,Africa
+Kiribati,KIR,Oceania
+Kosovo,XKX,Europe
+Kyrgyzstan,KGZ,Asia
+Lao People's Democratic Republic,LAO,Asia
+Latvia,LVA,Europe
+Lebanon,LBN,Asia
+Lesotho,LSO,Africa
+Liberia,LBR,Africa
+Lithuania,LTU,Europe
+Luxembourg,LUX,Europe
+"Macau, China",MAC,Asia
+Madagascar,MDG,Africa
+Malawi,MWI,Africa
+Malaysia,MYS,Asia
+Maldives,MDV,Asia
+Mali,MLI,Africa
+Malta,MLT,Europe
+Marshall Islands,MHL,Oceania
+Mauritania,MRT,Africa
+Mauritius,MUS,Africa
+Mexico,MEX,America
+Monaco,MCO,Europe
+Mongolia,MNG,Asia
+Montenegro,MNE,Europe
+Montserrat,MSR,America
+Morocco,MAR,Africa
+Mozambique,MOZ,Africa
+Myanmar,MMR,Asia
+Namibia,NAM,Africa
+Naoero,NRU,Oceania
+Nepal,NPL,Asia
+Netherlands,NLD,Europe
+New Caledonia,NCL,Oceania
+New Zealand,NZL,Oceania
+Niger,NER,Africa
+Nigeria,NGA,Africa
+Niue,NIU,Oceania
+North Macedonia,MKD,Europe
+Norway,NOR,Europe
+Occupied Palestinian Territory,PSE,Asia
+Pakistan,PAK,Asia
+Palau,PLW,Oceania
+Panama,PAN,America
+Papua New Guinea,PNG,Oceania
+Paraguay,PRY,America
+Peru,PER,America
+Philippines,PHL,Asia
+Poland,POL,Europe
+Portugal,PRT,Europe
+Puerto Rico,PRI,America
+Qatar,QAT,Asia
+Republic of Korea,KOR,Asia
+Republic of Moldova,MDA,Europe
+Romania,ROU,Europe
+Russian Federation,RUS,Europe
+Rwanda,RWA,Africa
+Réunion,REU,Africa
+Saint Lucia,LCA,America
+Samoa,WSM,Oceania
+Sao Tome and Principe,STP,Africa
+Senegal,SEN,Africa
+Serbia,SRB,Europe
+Seychelles,SYC,Africa
+Sierra Leone,SLE,Africa
+Singapore,SGP,Asia
+Slovakia,SVK,Europe
+Slovenia,SVN,Europe
+Somalia,SOM,Africa
+South Africa,ZAF,Africa
+Spain,ESP,Europe
+Sri Lanka,LKA,Asia
+Sudan,SDN,Africa
+Suriname,SUR,America
+Sweden,SWE,Europe
+Switzerland,CHE,Europe
+"Taiwan, China",TWN,Asia
+Tajikistan,TJK,Asia
+"Tanzania, United Republic of",TZA,Africa
+Thailand,THA,Asia
+Timor-Leste,TLS,Asia
+Togo,TGO,Africa
+Tokelau,TKL,Oceania
+Tonga,TON,Oceania
+Trinidad and Tobago,TTO,America
+Tunisia,TUN,Africa
+Tuvalu,TUV,Oceania
+Türkiye,TUR,Asia
+Uganda,UGA,Africa
+Ukraine,UKR,Europe
+United Arab Emirates,ARE,Asia
+United Kingdom of Great Britain and Northern Ireland,GBR,Europe
+United States of America,USA,America
+Uruguay,URY,America
+Uzbekistan,UZB,Asia
+Vanuatu,VUT,Oceania
+"Venezuela, Bolivarian Republic of",VEN,America
+Viet Nam,VNM,Asia
+Wallis and Futuna,WLF,Oceania
+Zambia,ZMB,Africa
+Zimbabwe,ZWE,Africa

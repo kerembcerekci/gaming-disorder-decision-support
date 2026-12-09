@@ -1,0 +1,20 @@
+Parameter,Description,Value,Source
+young_workers,"Employed aged 18–34, Türkiye",12163815.0,ILOSTAT 2025 (notebook 03)
+internet_share,Share using the Internet,0.9,World Bank (notebook 03)
+prevalence,Gaming disorder prevalence,0.0496,RQ2 simulation median (notebook 03)
+at_risk_share,Sub-threshold at-risk share (r),0.05,Assumption
+budget,"Annual budget, EUR (B)",5000000.0,Scenario input
+therapist_hours,Therapist hours per year (H),50000.0,Scenario input
+cbt_hours_per_person,Hours per CBT course (h),12.0,Assumption: 12 sessions
+c1,Cost: awareness programme,10.0,Assumption
+c2,Cost: online screening,3.0,Assumption
+c3,Cost: brief digital self-help,40.0,Assumption
+c4,Cost: digital therapy programme,350.0,Niemann et al. (2023): EUR 350
+c5,Cost: individual CBT,1200.0,"12 × ~EUR 100 per session (Gandjour, 2024)"
+e1,Effect: awareness (cases prevented per person),0.00225,Assumption: 1.5% incidence × 15% risk reduction
+e3,Effect: brief self-help,0.06,Assumption: 20% progression × 30% risk reduction
+e4,Effect: digital therapy,0.381,Niemann et al. (2023): 65.4% − 27.3% reliable change
+e5,Effect: individual CBT,0.428,"Harpas et al. (2025), adult-adjusted d = 0.8 → Kraemer SRD"
+uptake,Uptake among identified people (u),0.3,Assumption
+digital_suitable,Share of cases suited to digital care (s),0.6,Assumption
+min_cbt_coverage,"Minimum CBT coverage, equity (m)",0.0,Policy choice (0 = off)

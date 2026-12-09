@@ -1,0 +1,35 @@
+Outcome,Model,Term,Coef,CI low,CI high,p
+Anxiety (GAD-7),A,Motivation: Improving (vs Fun),0.432,0.042,0.823,0.03
+Anxiety (GAD-7),A,Motivation: Winning (vs Fun),1.521,0.969,2.074,0.0
+Anxiety (GAD-7),A,Motivation: Relaxing (vs Fun),1.782,0.911,2.653,0.0
+Anxiety (GAD-7),A,Gender: Female (vs Male),2.508,1.677,3.338,0.0
+Anxiety (GAD-7),A,Gender: Other (vs Male),3.991,-1.614,9.596,0.163
+Anxiety (GAD-7),A,Gaming hours (per 10 h/week),0.262,0.086,0.439,0.004
+Anxiety (GAD-7),A,Age (years),-0.057,-0.107,-0.007,0.025
+Anxiety (GAD-7),B,Motivation: Improving (vs Fun),0.687,-0.157,1.531,0.111
+Anxiety (GAD-7),B,Motivation: Winning (vs Fun),0.373,-0.753,1.5,0.516
+Anxiety (GAD-7),B,Motivation: Relaxing (vs Fun),1.892,0.154,3.63,0.033
+Anxiety (GAD-7),B,Gender: Female (vs Male),2.502,1.671,3.333,0.0
+Anxiety (GAD-7),B,Gender: Other (vs Male),4.124,-1.74,9.988,0.168
+Anxiety (GAD-7),B,Gaming hours (per 10 h/week),0.179,-0.11,0.468,0.226
+Anxiety (GAD-7),B,Hours × Improving,-0.109,-0.511,0.292,0.593
+Anxiety (GAD-7),B,Hours × Winning,0.51,0.015,1.006,0.043
+Anxiety (GAD-7),B,Hours × Relaxing,-0.063,-0.964,0.838,0.891
+Anxiety (GAD-7),B,Age (years),-0.057,-0.106,-0.007,0.026
+Life satisfaction (SWLS),A,Motivation: Improving (vs Fun),-0.548,-1.202,0.105,0.1
+Life satisfaction (SWLS),A,Motivation: Winning (vs Fun),-1.51,-2.336,-0.685,0.0
+Life satisfaction (SWLS),A,Motivation: Relaxing (vs Fun),-1.433,-2.72,-0.147,0.029
+Life satisfaction (SWLS),A,Gender: Female (vs Male),-0.144,-1.374,1.086,0.818
+Life satisfaction (SWLS),A,Gender: Other (vs Male),-5.647,-11.725,0.431,0.069
+Life satisfaction (SWLS),A,Gaming hours (per 10 h/week),-0.636,-0.881,-0.391,0.0
+Life satisfaction (SWLS),A,Age (years),0.231,0.151,0.311,0.0
+Life satisfaction (SWLS),B,Motivation: Improving (vs Fun),-0.729,-2.08,0.623,0.291
+Life satisfaction (SWLS),B,Motivation: Winning (vs Fun),-0.695,-2.225,0.834,0.373
+Life satisfaction (SWLS),B,Motivation: Relaxing (vs Fun),-0.738,-2.993,1.518,0.521
+Life satisfaction (SWLS),B,Gender: Female (vs Male),-0.134,-1.368,1.101,0.832
+Life satisfaction (SWLS),B,Gender: Other (vs Male),-5.385,-11.52,0.751,0.085
+Life satisfaction (SWLS),B,Gaming hours (per 10 h/week),-0.546,-0.934,-0.159,0.006
+Life satisfaction (SWLS),B,Hours × Improving,0.073,-0.526,0.673,0.81
+Life satisfaction (SWLS),B,Hours × Winning,-0.368,-0.952,0.215,0.216
+Life satisfaction (SWLS),B,Hours × Relaxing,-0.387,-1.474,0.699,0.485
+Life satisfaction (SWLS),B,Age (years),0.232,0.152,0.312,0.0

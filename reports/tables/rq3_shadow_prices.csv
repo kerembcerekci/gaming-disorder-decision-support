@@ -1,0 +1,9 @@
+Constraint,Meaning,Shadow price
+budget,Total cost ≤ budget,0.0006396573875802997
+reach_universal,x1 ≤ young workers,0.0
+reach_screening,x2 ≤ young workers using the Internet,0.0
+funnel_at_risk,x3 ≤ uptake × at-risk share × x2,0.03441370449678801
+funnel_cases,x4 + x5 ≤ uptake × prevalence × x2,0.0
+digital_suitability,x4 ≤ digital-suitable share × uptake × prevalence × x2,0.1571199143468951
+therapist_capacity,CBT hours per person × x5 ≤ therapist hours,0.0
+equity_cbt,x5 ≥ minimum CBT coverage × (1 − digital-suitable share) × uptake × prevalence × x2,0.0
